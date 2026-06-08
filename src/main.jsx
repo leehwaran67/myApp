@@ -17,19 +17,19 @@ import Patient from './components/Patient.tsx'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <Provider>
-      <BrowserRouter>
+      <BrowserRouter basename="/myApp">
         <Routes>
-          <Route path="/" element={<Home />}/>
-          <Route path="/Home" element={<Home />}/>
-          <Route path="/Reservation" element={<Reservation />}/>
-          <Route path="/Waiting" element={<Waiting />}/>
-          <Route path="/Login" element={<Login />}/>
-          <Route path="/Member" element={<Member />}/>
-          <Route path="/Health" element={<Health />}/>
-          <Route path="/Road" element={<Road />}/>
-          <Route path="/Doctor" element={<Doctor />}/>
-          <Route path="/Patient" element={<Patient />}/>
-          </Routes>
+          <Route index element={<Home />} />
+          <Route path="/Home" element={<Home />} />
+          <Route path="/Reservation" element={<Reservation />} />
+          <Route path="/Waiting" element={<Waiting />} />
+          <Route path="/Login" element={<Login />} />
+          <Route path="/Member" element={<Member />} />
+          <Route path="/Health" element={<Health />} />
+          <Route path="/Road" element={<Road />} />
+          <Route path="/Doctor" element={<Doctor />} />
+          <Route path="/Patient" element={<Patient />} />
+        </Routes>
       </BrowserRouter>
     </Provider>
   </StrictMode>
